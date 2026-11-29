@@ -1,0 +1,1709 @@
+{
+ "name": "STROBE",
+ "params": [
+  {
+   "key": "run",
+   "name": "RUN / STOP",
+   "options": [
+    "off",
+    "on"
+   ],
+   "default": 0
+  },
+  {
+   "key": "rec",
+   "name": "RECORD",
+   "options": [
+    "off",
+    "on"
+   ],
+   "default": 0
+  },
+  {
+   "key": "recplay",
+   "name": "REC PLAY",
+   "options": [
+    "off",
+    "on"
+   ],
+   "default": 0
+  },
+  {
+   "key": "touch",
+   "name": "TOUCH",
+   "options": [
+    "ENTER",
+    "PLAY"
+   ],
+   "default": 0
+  },
+  {
+   "key": "zoomsel",
+   "name": "ZOOM",
+   "options": [
+    "off",
+    "on"
+   ],
+   "default": 0
+  },
+  {
+   "key": "zoomout",
+   "name": "ZOOM OUT",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "momentary": true
+  },
+  {
+   "key": "key",
+   "name": "KEY",
+   "options": [
+    "C",
+    "C#",
+    "D",
+    "D#",
+    "E",
+    "F",
+    "F#",
+    "G",
+    "G#",
+    "A",
+    "A#",
+    "B"
+   ],
+   "default": 0
+  },
+  {
+   "key": "mode",
+   "name": "MODE",
+   "options": [
+    "MAJOR",
+    "DORIAN",
+    "PHRYGIAN",
+    "LYDIAN",
+    "MIXOLYDIAN",
+    "MINOR",
+    "LOCRIAN",
+    "HARM MINOR",
+    "MEL MINOR",
+    "PENTA MAJ",
+    "PENTA MIN",
+    "BLUES",
+    "WHOLE TONE",
+    "DIMINISHED",
+    "CHROMATIC"
+   ],
+   "default": 0
+  },
+  {
+   "key": "span",
+   "name": "SPAN",
+   "options": [
+    "TURN 1",
+    "TURN 2",
+    "TURN 3",
+    "TURN 4",
+    "TURN 5",
+    "TURN 6",
+    "TURN 7",
+    "TURNS 2-3",
+    "TURNS 3-5",
+    "ALL TURNS"
+   ],
+   "default": 2
+  },
+  {
+   "key": "apply",
+   "name": "APPLY FIGURE",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "momentary": true
+  },
+  {
+   "key": "mirror",
+   "name": "MIRROR",
+   "options": [
+    "off",
+    "on"
+   ],
+   "default": 0
+  },
+  {
+   "key": "clear",
+   "name": "CLEAR ALL",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "momentary": true
+  },
+  {
+   "key": "chain_l",
+   "name": "5TH LEFT",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "momentary": true
+  },
+  {
+   "key": "chain_r",
+   "name": "5TH RIGHT",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "momentary": true
+  },
+  {
+   "key": "clearrec",
+   "name": "CLEAR REC",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "momentary": true
+  },
+  {
+   "key": "shift_l",
+   "name": "SHIFT LEFT",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "momentary": true
+  },
+  {
+   "key": "shift_r",
+   "name": "SHIFT RIGHT",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "momentary": true
+  },
+  {
+   "key": "view",
+   "name": "VIEW",
+   "options": [
+    "OVERVIEW",
+    "PART 1",
+    "PART 2",
+    "PART 3",
+    "PART 4",
+    "PART 5",
+    "PART 6"
+   ],
+   "default": 0
+  },
+  {
+   "key": "zsel1",
+   "name": "ZOOM PART 1",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "momentary": true
+  },
+  {
+   "key": "zsel2",
+   "name": "ZOOM PART 2",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "momentary": true
+  },
+  {
+   "key": "zsel3",
+   "name": "ZOOM PART 3",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "momentary": true
+  },
+  {
+   "key": "zsel4",
+   "name": "ZOOM PART 4",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "momentary": true
+  },
+  {
+   "key": "zsel5",
+   "name": "ZOOM PART 5",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "momentary": true
+  },
+  {
+   "key": "zsel6",
+   "name": "ZOOM PART 6",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "momentary": true
+  },
+  {
+   "key": "tempo",
+   "name": "TEMPO",
+   "min": 30,
+   "max": 300,
+   "default": 120,
+   "display": "int"
+  },
+  {
+   "key": "gate",
+   "name": "GATE",
+   "min": 5,
+   "max": 100,
+   "default": 60,
+   "display": "int",
+   "unit": "%"
+  },
+  {
+   "key": "vel",
+   "name": "VELOCITY",
+   "min": 1,
+   "max": 127,
+   "default": 100,
+   "display": "int"
+  },
+  {
+   "key": "human",
+   "name": "HUMAN",
+   "min": 0,
+   "max": 100,
+   "default": 0,
+   "display": "int",
+   "unit": "%"
+  },
+  {
+   "key": "oct",
+   "name": "OCTAVE",
+   "min": 0,
+   "max": 8,
+   "default": 3,
+   "display": "int"
+  },
+  {
+   "key": "ch",
+   "name": "CHANNEL",
+   "min": 1,
+   "max": 16,
+   "default": 1,
+   "display": "int"
+  },
+  {
+   "key": "len",
+   "name": "LENGTH",
+   "options": [
+    "1 BEAT",
+    "2 BEATS",
+    "3 BEATS",
+    "4 BEATS",
+    "6 BEATS",
+    "8 BEATS",
+    "12 BEATS",
+    "16 BEATS"
+   ],
+   "default": 3
+  },
+  {
+   "key": "dir",
+   "name": "DIRECTION",
+   "options": [
+    "FWD",
+    "REV",
+    "BOOMERANG"
+   ],
+   "default": 0
+  },
+  {
+   "key": "rate1",
+   "name": "TURN 1 RATE",
+   "options": [
+    "x1",
+    "x2",
+    "x3",
+    "x4",
+    "/2",
+    "/3",
+    "x1.5",
+    "OFF"
+   ],
+   "default": 0
+  },
+  {
+   "key": "rate2",
+   "name": "TURN 2 RATE",
+   "options": [
+    "x1",
+    "x2",
+    "x3",
+    "x4",
+    "/2",
+    "/3",
+    "x1.5",
+    "OFF"
+   ],
+   "default": 0
+  },
+  {
+   "key": "rate3",
+   "name": "TURN 3 RATE",
+   "options": [
+    "x1",
+    "x2",
+    "x3",
+    "x4",
+    "/2",
+    "/3",
+    "x1.5",
+    "OFF"
+   ],
+   "default": 0
+  },
+  {
+   "key": "rate4",
+   "name": "TURN 4 RATE",
+   "options": [
+    "x1",
+    "x2",
+    "x3",
+    "x4",
+    "/2",
+    "/3",
+    "x1.5",
+    "OFF"
+   ],
+   "default": 0
+  },
+  {
+   "key": "rate5",
+   "name": "TURN 5 RATE",
+   "options": [
+    "x1",
+    "x2",
+    "x3",
+    "x4",
+    "/2",
+    "/3",
+    "x1.5",
+    "OFF"
+   ],
+   "default": 0
+  },
+  {
+   "key": "rate6",
+   "name": "TURN 6 RATE",
+   "options": [
+    "x1",
+    "x2",
+    "x3",
+    "x4",
+    "/2",
+    "/3",
+    "x1.5",
+    "OFF"
+   ],
+   "default": 0
+  },
+  {
+   "key": "rate7",
+   "name": "TURN 7 RATE",
+   "options": [
+    "x1",
+    "x2",
+    "x3",
+    "x4",
+    "/2",
+    "/3",
+    "x1.5",
+    "OFF"
+   ],
+   "default": 0
+  },
+  {
+   "key": "reclen",
+   "name": "REC LENGTH",
+   "options": [
+    "1 BAR",
+    "2 BARS",
+    "4 BARS",
+    "8 BARS"
+   ],
+   "default": 1
+  },
+  {
+   "key": "recq",
+   "name": "REC QUANTIZE",
+   "options": [
+    "OFF",
+    "1/16",
+    "1/8",
+    "1/4"
+   ],
+   "default": 0
+  },
+  {
+   "key": "thru",
+   "name": "MIDI THRU",
+   "options": [
+    "off",
+    "on"
+   ],
+   "default": 0
+  },
+  {
+   "key": "tx_part",
+   "name": "PART TEXT",
+   "display": "string",
+   "type": "readout",
+   "poll": true
+  },
+  {
+   "key": "tx_key",
+   "name": "KEY TEXT",
+   "display": "string",
+   "type": "readout",
+   "poll": true
+  },
+  {
+   "key": "tx_now",
+   "name": "NOW TEXT",
+   "display": "string",
+   "type": "readout",
+   "poll": true
+  },
+  {
+   "key": "tx_rec",
+   "name": "REC TEXT",
+   "display": "string",
+   "type": "readout",
+   "poll": true
+  },
+  {
+   "key": "tx_bpm",
+   "name": "BPM TEXT",
+   "display": "string",
+   "type": "readout",
+   "poll": true
+  },
+  {
+   "key": "tx_ch",
+   "name": "CH TEXT",
+   "display": "string",
+   "type": "readout",
+   "poll": true
+  },
+  {
+   "key": "lamp_0",
+   "name": "LAMP C",
+   "options": [
+    "off",
+    "on"
+   ],
+   "default": 0,
+   "poll": false
+  },
+  {
+   "key": "lamp_1",
+   "name": "LAMP C#",
+   "options": [
+    "off",
+    "on"
+   ],
+   "default": 0,
+   "poll": false
+  },
+  {
+   "key": "lamp_2",
+   "name": "LAMP D",
+   "options": [
+    "off",
+    "on"
+   ],
+   "default": 0,
+   "poll": false
+  },
+  {
+   "key": "lamp_3",
+   "name": "LAMP D#",
+   "options": [
+    "off",
+    "on"
+   ],
+   "default": 0,
+   "poll": false
+  },
+  {
+   "key": "lamp_4",
+   "name": "LAMP E",
+   "options": [
+    "off",
+    "on"
+   ],
+   "default": 0,
+   "poll": false
+  },
+  {
+   "key": "lamp_5",
+   "name": "LAMP F",
+   "options": [
+    "off",
+    "on"
+   ],
+   "default": 0,
+   "poll": false
+  },
+  {
+   "key": "lamp_6",
+   "name": "LAMP F#",
+   "options": [
+    "off",
+    "on"
+   ],
+   "default": 0,
+   "poll": false
+  },
+  {
+   "key": "lamp_7",
+   "name": "LAMP G",
+   "options": [
+    "off",
+    "on"
+   ],
+   "default": 0,
+   "poll": false
+  },
+  {
+   "key": "lamp_8",
+   "name": "LAMP G#",
+   "options": [
+    "off",
+    "on"
+   ],
+   "default": 0,
+   "poll": false
+  },
+  {
+   "key": "lamp_9",
+   "name": "LAMP A",
+   "options": [
+    "off",
+    "on"
+   ],
+   "default": 0,
+   "poll": false
+  },
+  {
+   "key": "lamp_10",
+   "name": "LAMP A#",
+   "options": [
+    "off",
+    "on"
+   ],
+   "default": 0,
+   "poll": false
+  },
+  {
+   "key": "lamp_11",
+   "name": "LAMP B",
+   "options": [
+    "off",
+    "on"
+   ],
+   "default": 0,
+   "poll": false
+  },
+  {
+   "key": "hx_0",
+   "name": "HEX 0 C T1",
+   "options": [
+    "off",
+    "on"
+   ],
+   "default": 0
+  },
+  {
+   "key": "hx_1",
+   "name": "HEX 1 C# T1",
+   "options": [
+    "off",
+    "on"
+   ],
+   "default": 0
+  },
+  {
+   "key": "hx_2",
+   "name": "HEX 2 D T1",
+   "options": [
+    "off",
+    "on"
+   ],
+   "default": 0
+  },
+  {
+   "key": "hx_3",
+   "name": "HEX 3 D# T1",
+   "options": [
+    "off",
+    "on"
+   ],
+   "default": 0
+  },
+  {
+   "key": "hx_4",
+   "name": "HEX 4 E T1",
+   "options": [
+    "off",
+    "on"
+   ],
+   "default": 0
+  },
+  {
+   "key": "hx_5",
+   "name": "HEX 5 F T1",
+   "options": [
+    "off",
+    "on"
+   ],
+   "default": 0
+  },
+  {
+   "key": "hx_6",
+   "name": "HEX 6 F# T1",
+   "options": [
+    "off",
+    "on"
+   ],
+   "default": 0
+  },
+  {
+   "key": "hx_7",
+   "name": "HEX 7 G T1",
+   "options": [
+    "off",
+    "on"
+   ],
+   "default": 0
+  },
+  {
+   "key": "hx_8",
+   "name": "HEX 8 G# T1",
+   "options": [
+    "off",
+    "on"
+   ],
+   "default": 0
+  },
+  {
+   "key": "hx_9",
+   "name": "HEX 9 A T1",
+   "options": [
+    "off",
+    "on"
+   ],
+   "default": 0
+  },
+  {
+   "key": "hx_10",
+   "name": "HEX 10 A# T1",
+   "options": [
+    "off",
+    "on"
+   ],
+   "default": 0
+  },
+  {
+   "key": "hx_11",
+   "name": "HEX 11 B T1",
+   "options": [
+    "off",
+    "on"
+   ],
+   "default": 0
+  },
+  {
+   "key": "hx_12",
+   "name": "HEX 12 C T2",
+   "options": [
+    "off",
+    "on"
+   ],
+   "default": 0
+  },
+  {
+   "key": "hx_13",
+   "name": "HEX 13 C# T2",
+   "options": [
+    "off",
+    "on"
+   ],
+   "default": 0
+  },
+  {
+   "key": "hx_14",
+   "name": "HEX 14 D T2",
+   "options": [
+    "off",
+    "on"
+   ],
+   "default": 0
+  },
+  {
+   "key": "hx_15",
+   "name": "HEX 15 D# T2",
+   "options": [
+    "off",
+    "on"
+   ],
+   "default": 0
+  },
+  {
+   "key": "hx_16",
+   "name": "HEX 16 E T2",
+   "options": [
+    "off",
+    "on"
+   ],
+   "default": 0
+  },
+  {
+   "key": "hx_17",
+   "name": "HEX 17 F T2",
+   "options": [
+    "off",
+    "on"
+   ],
+   "default": 0
+  },
+  {
+   "key": "hx_18",
+   "name": "HEX 18 F# T2",
+   "options": [
+    "off",
+    "on"
+   ],
+   "default": 0
+  },
+  {
+   "key": "hx_19",
+   "name": "HEX 19 G T2",
+   "options": [
+    "off",
+    "on"
+   ],
+   "default": 0
+  },
+  {
+   "key": "hx_20",
+   "name": "HEX 20 G# T2",
+   "options": [
+    "off",
+    "on"
+   ],
+   "default": 0
+  },
+  {
+   "key": "hx_21",
+   "name": "HEX 21 A T2",
+   "options": [
+    "off",
+    "on"
+   ],
+   "default": 0
+  },
+  {
+   "key": "hx_22",
+   "name": "HEX 22 A# T2",
+   "options": [
+    "off",
+    "on"
+   ],
+   "default": 0
+  },
+  {
+   "key": "hx_23",
+   "name": "HEX 23 B T2",
+   "options": [
+    "off",
+    "on"
+   ],
+   "default": 0
+  },
+  {
+   "key": "hx_24",
+   "name": "HEX 24 C T3",
+   "options": [
+    "off",
+    "on"
+   ],
+   "default": 0
+  },
+  {
+   "key": "hx_25",
+   "name": "HEX 25 C# T3",
+   "options": [
+    "off",
+    "on"
+   ],
+   "default": 0
+  },
+  {
+   "key": "hx_26",
+   "name": "HEX 26 D T3",
+   "options": [
+    "off",
+    "on"
+   ],
+   "default": 0
+  },
+  {
+   "key": "hx_27",
+   "name": "HEX 27 D# T3",
+   "options": [
+    "off",
+    "on"
+   ],
+   "default": 0
+  },
+  {
+   "key": "hx_28",
+   "name": "HEX 28 E T3",
+   "options": [
+    "off",
+    "on"
+   ],
+   "default": 0
+  },
+  {
+   "key": "hx_29",
+   "name": "HEX 29 F T3",
+   "options": [
+    "off",
+    "on"
+   ],
+   "default": 0
+  },
+  {
+   "key": "hx_30",
+   "name": "HEX 30 F# T3",
+   "options": [
+    "off",
+    "on"
+   ],
+   "default": 0
+  },
+  {
+   "key": "hx_31",
+   "name": "HEX 31 G T3",
+   "options": [
+    "off",
+    "on"
+   ],
+   "default": 0
+  },
+  {
+   "key": "hx_32",
+   "name": "HEX 32 G# T3",
+   "options": [
+    "off",
+    "on"
+   ],
+   "default": 0
+  },
+  {
+   "key": "hx_33",
+   "name": "HEX 33 A T3",
+   "options": [
+    "off",
+    "on"
+   ],
+   "default": 0
+  },
+  {
+   "key": "hx_34",
+   "name": "HEX 34 A# T3",
+   "options": [
+    "off",
+    "on"
+   ],
+   "default": 0
+  },
+  {
+   "key": "hx_35",
+   "name": "HEX 35 B T3",
+   "options": [
+    "off",
+    "on"
+   ],
+   "default": 0
+  },
+  {
+   "key": "hx_36",
+   "name": "HEX 36 C T4",
+   "options": [
+    "off",
+    "on"
+   ],
+   "default": 0
+  },
+  {
+   "key": "hx_37",
+   "name": "HEX 37 C# T4",
+   "options": [
+    "off",
+    "on"
+   ],
+   "default": 0
+  },
+  {
+   "key": "hx_38",
+   "name": "HEX 38 D T4",
+   "options": [
+    "off",
+    "on"
+   ],
+   "default": 0
+  },
+  {
+   "key": "hx_39",
+   "name": "HEX 39 D# T4",
+   "options": [
+    "off",
+    "on"
+   ],
+   "default": 0
+  },
+  {
+   "key": "hx_40",
+   "name": "HEX 40 E T4",
+   "options": [
+    "off",
+    "on"
+   ],
+   "default": 0
+  },
+  {
+   "key": "hx_41",
+   "name": "HEX 41 F T4",
+   "options": [
+    "off",
+    "on"
+   ],
+   "default": 0
+  },
+  {
+   "key": "hx_42",
+   "name": "HEX 42 F# T4",
+   "options": [
+    "off",
+    "on"
+   ],
+   "default": 0
+  },
+  {
+   "key": "hx_43",
+   "name": "HEX 43 G T4",
+   "options": [
+    "off",
+    "on"
+   ],
+   "default": 0
+  },
+  {
+   "key": "hx_44",
+   "name": "HEX 44 G# T4",
+   "options": [
+    "off",
+    "on"
+   ],
+   "default": 0
+  },
+  {
+   "key": "hx_45",
+   "name": "HEX 45 A T4",
+   "options": [
+    "off",
+    "on"
+   ],
+   "default": 0
+  },
+  {
+   "key": "hx_46",
+   "name": "HEX 46 A# T4",
+   "options": [
+    "off",
+    "on"
+   ],
+   "default": 0
+  },
+  {
+   "key": "hx_47",
+   "name": "HEX 47 B T4",
+   "options": [
+    "off",
+    "on"
+   ],
+   "default": 0
+  },
+  {
+   "key": "hx_48",
+   "name": "HEX 48 C T5",
+   "options": [
+    "off",
+    "on"
+   ],
+   "default": 0
+  },
+  {
+   "key": "hx_49",
+   "name": "HEX 49 C# T5",
+   "options": [
+    "off",
+    "on"
+   ],
+   "default": 0
+  },
+  {
+   "key": "hx_50",
+   "name": "HEX 50 D T5",
+   "options": [
+    "off",
+    "on"
+   ],
+   "default": 0
+  },
+  {
+   "key": "hx_51",
+   "name": "HEX 51 D# T5",
+   "options": [
+    "off",
+    "on"
+   ],
+   "default": 0
+  },
+  {
+   "key": "hx_52",
+   "name": "HEX 52 E T5",
+   "options": [
+    "off",
+    "on"
+   ],
+   "default": 0
+  },
+  {
+   "key": "hx_53",
+   "name": "HEX 53 F T5",
+   "options": [
+    "off",
+    "on"
+   ],
+   "default": 0
+  },
+  {
+   "key": "hx_54",
+   "name": "HEX 54 F# T5",
+   "options": [
+    "off",
+    "on"
+   ],
+   "default": 0
+  },
+  {
+   "key": "hx_55",
+   "name": "HEX 55 G T5",
+   "options": [
+    "off",
+    "on"
+   ],
+   "default": 0
+  },
+  {
+   "key": "hx_56",
+   "name": "HEX 56 G# T5",
+   "options": [
+    "off",
+    "on"
+   ],
+   "default": 0
+  },
+  {
+   "key": "hx_57",
+   "name": "HEX 57 A T5",
+   "options": [
+    "off",
+    "on"
+   ],
+   "default": 0
+  },
+  {
+   "key": "hx_58",
+   "name": "HEX 58 A# T5",
+   "options": [
+    "off",
+    "on"
+   ],
+   "default": 0
+  },
+  {
+   "key": "hx_59",
+   "name": "HEX 59 B T5",
+   "options": [
+    "off",
+    "on"
+   ],
+   "default": 0
+  },
+  {
+   "key": "hx_60",
+   "name": "HEX 60 C T6",
+   "options": [
+    "off",
+    "on"
+   ],
+   "default": 0
+  },
+  {
+   "key": "hx_61",
+   "name": "HEX 61 C# T6",
+   "options": [
+    "off",
+    "on"
+   ],
+   "default": 0
+  },
+  {
+   "key": "hx_62",
+   "name": "HEX 62 D T6",
+   "options": [
+    "off",
+    "on"
+   ],
+   "default": 0
+  },
+  {
+   "key": "hx_63",
+   "name": "HEX 63 D# T6",
+   "options": [
+    "off",
+    "on"
+   ],
+   "default": 0
+  },
+  {
+   "key": "hx_64",
+   "name": "HEX 64 E T6",
+   "options": [
+    "off",
+    "on"
+   ],
+   "default": 0
+  },
+  {
+   "key": "hx_65",
+   "name": "HEX 65 F T6",
+   "options": [
+    "off",
+    "on"
+   ],
+   "default": 0
+  },
+  {
+   "key": "hx_66",
+   "name": "HEX 66 F# T6",
+   "options": [
+    "off",
+    "on"
+   ],
+   "default": 0
+  },
+  {
+   "key": "hx_67",
+   "name": "HEX 67 G T6",
+   "options": [
+    "off",
+    "on"
+   ],
+   "default": 0
+  },
+  {
+   "key": "hx_68",
+   "name": "HEX 68 G# T6",
+   "options": [
+    "off",
+    "on"
+   ],
+   "default": 0
+  },
+  {
+   "key": "hx_69",
+   "name": "HEX 69 A T6",
+   "options": [
+    "off",
+    "on"
+   ],
+   "default": 0
+  },
+  {
+   "key": "hx_70",
+   "name": "HEX 70 A# T6",
+   "options": [
+    "off",
+    "on"
+   ],
+   "default": 0
+  },
+  {
+   "key": "hx_71",
+   "name": "HEX 71 B T6",
+   "options": [
+    "off",
+    "on"
+   ],
+   "default": 0
+  },
+  {
+   "key": "hx_72",
+   "name": "HEX 72 C T7",
+   "options": [
+    "off",
+    "on"
+   ],
+   "default": 0
+  },
+  {
+   "key": "hx_73",
+   "name": "HEX 73 C# T7",
+   "options": [
+    "off",
+    "on"
+   ],
+   "default": 0
+  },
+  {
+   "key": "hx_74",
+   "name": "HEX 74 D T7",
+   "options": [
+    "off",
+    "on"
+   ],
+   "default": 0
+  },
+  {
+   "key": "hx_75",
+   "name": "HEX 75 D# T7",
+   "options": [
+    "off",
+    "on"
+   ],
+   "default": 0
+  },
+  {
+   "key": "hx_76",
+   "name": "HEX 76 E T7",
+   "options": [
+    "off",
+    "on"
+   ],
+   "default": 0
+  },
+  {
+   "key": "hx_77",
+   "name": "HEX 77 F T7",
+   "options": [
+    "off",
+    "on"
+   ],
+   "default": 0
+  },
+  {
+   "key": "hx_78",
+   "name": "HEX 78 F# T7",
+   "options": [
+    "off",
+    "on"
+   ],
+   "default": 0
+  },
+  {
+   "key": "hx_79",
+   "name": "HEX 79 G T7",
+   "options": [
+    "off",
+    "on"
+   ],
+   "default": 0
+  },
+  {
+   "key": "hx_80",
+   "name": "HEX 80 G# T7",
+   "options": [
+    "off",
+    "on"
+   ],
+   "default": 0
+  },
+  {
+   "key": "hx_81",
+   "name": "HEX 81 A T7",
+   "options": [
+    "off",
+    "on"
+   ],
+   "default": 0
+  },
+  {
+   "key": "hx_82",
+   "name": "HEX 82 A# T7",
+   "options": [
+    "off",
+    "on"
+   ],
+   "default": 0
+  },
+  {
+   "key": "hx_83",
+   "name": "HEX 83 B T7",
+   "options": [
+    "off",
+    "on"
+   ],
+   "default": 0
+  },
+  {
+   "key": "pl_cur",
+   "name": "PRESET",
+   "min": 0,
+   "max": 9999,
+   "default": 0,
+   "display": "int",
+   "nudge_pct": 2
+  },
+  {
+   "key": "pl_1",
+   "name": "PRESET ROW 1",
+   "display": "string",
+   "type": "readout",
+   "poll": true
+  },
+  {
+   "key": "pl_2",
+   "name": "PRESET ROW 2",
+   "display": "string",
+   "type": "readout",
+   "poll": true
+  },
+  {
+   "key": "pl_3",
+   "name": "PRESET ROW 3",
+   "display": "string",
+   "type": "readout",
+   "poll": true
+  },
+  {
+   "key": "pl_4",
+   "name": "PRESET ROW 4",
+   "display": "string",
+   "type": "readout",
+   "poll": true
+  },
+  {
+   "key": "pl_5",
+   "name": "PRESET ROW 5",
+   "display": "string",
+   "type": "readout",
+   "poll": true
+  },
+  {
+   "key": "pl_6",
+   "name": "PRESET ROW 6",
+   "display": "string",
+   "type": "readout",
+   "poll": true
+  },
+  {
+   "key": "pl_7",
+   "name": "PRESET ROW 7",
+   "display": "string",
+   "type": "readout",
+   "poll": true
+  },
+  {
+   "key": "pl_8",
+   "name": "PRESET ROW 8",
+   "display": "string",
+   "type": "readout",
+   "poll": true
+  },
+  {
+   "key": "pl_load",
+   "name": "LOAD PRESET",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "momentary": true
+  },
+  {
+   "key": "pl_save",
+   "name": "SAVE PRESET",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "momentary": true
+  },
+  {
+   "key": "pl_del",
+   "name": "DELETE USER SLOT",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "momentary": true
+  },
+  {
+   "key": "pl_prev",
+   "name": "PRESET PREV",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "momentary": true
+  },
+  {
+   "key": "pl_next",
+   "name": "PRESET NEXT",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "momentary": true
+  },
+  {
+   "key": "pl_up",
+   "name": "PRESET PAGE UP",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "momentary": true
+  },
+  {
+   "key": "pl_dn",
+   "name": "PRESET PAGE DOWN",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "momentary": true
+  },
+  {
+   "key": "tx_plname",
+   "name": "PRESET NAME",
+   "display": "string",
+   "type": "readout",
+   "poll": true
+  },
+  {
+   "key": "tx_plinfo",
+   "name": "PRESET INFO",
+   "display": "string",
+   "type": "readout",
+   "poll": true
+  },
+  {
+   "key": "croot",
+   "name": "CHORD ROOT",
+   "options": [
+    "C",
+    "C#",
+    "D",
+    "D#",
+    "E",
+    "F",
+    "F#",
+    "G",
+    "G#",
+    "A",
+    "A#",
+    "B"
+   ],
+   "default": 0
+  },
+  {
+   "key": "ctype",
+   "name": "CHORD TYPE",
+   "options": [
+    "MAJOR",
+    "MINOR",
+    "7",
+    "MAJ7",
+    "M7",
+    "DIM",
+    "AUG",
+    "DIM7"
+   ],
+   "default": 0
+  },
+  {
+   "key": "chord_set",
+   "name": "CHORD SET",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "momentary": true
+  },
+  {
+   "key": "chord_add",
+   "name": "CHORD ADD",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "momentary": true
+  },
+  {
+   "key": "cdeg",
+   "name": "DEGREE",
+   "options": [
+    "I",
+    "II",
+    "III",
+    "IV",
+    "V",
+    "VI",
+    "VII"
+   ],
+   "default": 0
+  },
+  {
+   "key": "c7",
+   "name": "SEVENTH",
+   "options": [
+    "off",
+    "on"
+   ],
+   "default": 0
+  },
+  {
+   "key": "chord_dia",
+   "name": "DIATONIC CHORD",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "momentary": true
+  },
+  {
+   "key": "cnote",
+   "name": "CHORD ON NOTE",
+   "options": [
+    "OFF",
+    "MAJOR",
+    "MINOR",
+    "7",
+    "MAJ7",
+    "M7",
+    "DIM",
+    "AUG",
+    "DIM7"
+   ],
+   "default": 0
+  },
+  {
+   "key": "style",
+   "name": "PLAY STYLE",
+   "options": [
+    "HANDS",
+    "ARP UP",
+    "ARP DOWN",
+    "ARP UP-DOWN",
+    "BLOCK"
+   ],
+   "default": 0
+  },
+  {
+   "key": "astep",
+   "name": "ARP STEP",
+   "options": [
+    "1/16",
+    "1/8",
+    "1/4",
+    "1/2",
+    "1 BAR"
+   ],
+   "default": 1
+  },
+  {
+   "key": "chain",
+   "name": "CHAINED SCALES",
+   "options": [
+    "OFF",
+    "SHARPS",
+    "FLATS MIRROR",
+    "SHARPS+MIRROR"
+   ],
+   "default": 0
+  },
+  {
+   "key": "undo",
+   "name": "UNDO",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "momentary": true
+  },
+  {
+   "key": "redo",
+   "name": "REDO",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "momentary": true
+  },
+  {
+   "key": "erase_span",
+   "name": "ERASE SPAN",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "momentary": true
+  },
+  {
+   "key": "tx_chord",
+   "name": "CHORD TEXT",
+   "display": "string",
+   "type": "readout",
+   "poll": true
+  },
+  {
+   "key": "rndamt",
+   "name": "RANDOM AMOUNT",
+   "options": [
+    "10%",
+    "25%",
+    "50%",
+    "75%",
+    "100%"
+   ],
+   "default": 2
+  },
+  {
+   "key": "randomize",
+   "name": "RANDOMIZE",
+   "min": 0,
+   "max": 1,
+   "default": 0,
+   "momentary": true
+  },
+  {
+   "key": "keys",
+   "name": "PADS / KEYS",
+   "options": [
+    "OFF",
+    "KEYS PLAY",
+    "KEYS GATE"
+   ],
+   "default": 1
+  },
+  {
+   "key": "sync",
+   "name": "SYNC",
+   "options": [
+    "off",
+    "on"
+   ],
+   "default": 1
+  }
+ ]
+}
