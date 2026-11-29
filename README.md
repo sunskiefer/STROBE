@@ -46,6 +46,8 @@ Download from the releases, unzip, and follow `INSTALL.md` inside (needs root sh
 - `STROBE-0.6.0-mpc-armv7.zip`: Akai Force and the other first-generation devices. **Tested on a Force, MPC OS 3.9.1.**
 - `STROBE-0.6.0-mpc-aarch64.zip`: Gen2 devices (64-bit). Not tested on a Gen2 device.
 
+The zips are the portable plugin-folder layout and carry `plugin.json`, the folder format MPC OS 3.10.1 and later list plugins from.
+
 ## Build
 `tools/gen_params.py`, `tools/gen_presets.py` and `tools/gen_skin.py` generate the parameters, presets and skin from `tools/strobe_spec.py`;
 `build.sh` compiles the engine and links it with the wrapper from [mpc-vst-plugins](https://github.com/open-mpc/mpc-vst-plugins)
