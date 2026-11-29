@@ -19,6 +19,24 @@ device yet, and no MPC OS version is recorded (tested.json is empty). Built for 
   (always lands on something different); PADS / KEYS: a held key plays the pattern and transposes it (C3 = as lit), or gates it.
 - **PRESETS**: 312 factory presets in a list, then your own saved slots (no small limit), then an empty slot to save into.
 
+## At a glance
+| | |
+|---|---|
+| Type | MIDI-only sequencer / note entry, VST2 for MPC OS (no audio) |
+| Devices | Akai Force and first-generation MPCs (armv7); Gen2 devices (aarch64, untested) |
+| MPC OS | 3.x |
+| Pages | HEX, CHORDS, CLOCK, REC / MIDI, PRESETS |
+| Notes | 84 hexagons: 7 turns x 12 notes, one colour per note |
+| Scales and modes | 15, in any key |
+| Chords | 8 types, diatonic chords, chord on every note |
+| Play styles | Hands (polyrhythm), arpeggio up / down / up-down, block, boomerang, chained scales |
+| Recording | Loop of 1 to 8 bars, quantize, overdub, up to 512 notes |
+| Presets | 312 factory + your own slots |
+| MIDI out | Own port "STROBE / MIDI Out", channel 1 to 16 |
+| Vendor / licence | L'Cronx, PolyForm Noncommercial 1.0.0 (free, not for sale) |
+
+Full manual: [docs/USER_GUIDE.md](docs/USER_GUIDE.md). Changes: [CHANGELOG.md](CHANGELOG.md). Tips: [ko-fi.com/lcronx](https://ko-fi.com/lcronx).
+
 ## MIDI output
 MPC OS ignores MIDI that a plugin sends out, so STROBE opens its own MIDI port, **STROBE / MIDI Out**. In MPC, open Preferences > MIDI and
 enable **Track** on that port, then choose it as the input of the tracks you want to play. See the [user guide](docs/USER_GUIDE.md).
