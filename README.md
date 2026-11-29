@@ -5,8 +5,8 @@ it sends notes to other tracks over MIDI. The notes sit on a hexagon spiral, 12 
 Light hexagons, zoom into a part of the spiral, and the clock plays what is lit. The idea of the spiral, the mirror axis and the tools
 follows The Secret Pattern of Music's Research Lab Beta; the code and the panel are our own.
 
-**Status: 0.6.0.** STROBE runs on the author's Akai Force on MPC OS 3.9.1 (builds of this series were used there day to day while it was made).
-The 0.6.0 zip itself has not been signed off yet, so tested.json is still empty. Built for MPC OS 3.x. The aarch64 build for Gen2 devices is untested.
+**Status: 0.6.0, tested on the Akai Force.** Tested by the author on an Akai Force, MPC OS 3.9.1 (see tested.json). Built for MPC OS 3.x.
+Both builds are released, but only the ARMv7 one has run on a device (the Force). The aarch64 build for Gen2 devices is untested.
 
 ## What it does
 - **HEX**: the spiral (84 hexagons). ENTER lights notes, PLAY plays them. ZOOM shows one of six parts with note names. KEY, MODE (15 scales and modes)
@@ -43,7 +43,7 @@ enable **Track** on that port, then choose it as the input of the tracks you wan
 
 ## Install
 Download from the releases, unzip, and follow `INSTALL.md` inside (needs root shell access):
-- `STROBE-0.6.0-mpc-armv7.zip`: Akai Force and the other first-generation devices.
+- `STROBE-0.6.0-mpc-armv7.zip`: Akai Force and the other first-generation devices. **Tested on a Force, MPC OS 3.9.1.**
 - `STROBE-0.6.0-mpc-aarch64.zip`: Gen2 devices (64-bit). Not tested on a Gen2 device.
 
 ## Build

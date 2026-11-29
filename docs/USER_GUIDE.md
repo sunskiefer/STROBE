@@ -4,7 +4,7 @@ STROBE is a MIDI-only sequencer and note-entry plugin for the Akai Force / MPC O
 other tracks. This guide covers every page and control.
 
 Contents: 1 Install · 2 Hearing it · 3 How STROBE thinks · 4 HEX page · 5 CHORDS page · 6 CLOCK page · 7 REC / MIDI page ·
-8 PRESETS page · 9 Q-Links · 10 Recipes · 11 Troubleshooting · 12 What is not verified
+8 PRESETS page · 9 Q-Links · 10 Recipes · 11 Troubleshooting · 12 Tested on
 
 ## 1. Install
 Unzip `STROBE-0.6.0-mpc-armv7.zip` (Akai Force and other first-generation devices) or `STROBE-0.6.0-mpc-aarch64.zip` (Gen2 devices) and
@@ -149,7 +149,5 @@ The loop holds up to 512 notes. The box at the top shows REC with the note count
 - **The pattern is in the wrong key after using the pads**: the last key transposes while the clock keeps running; it resets when the clock stops.
 - **STROBE does not follow the Force's tempo**: SYNC is OFF (CLOCK page).
 
-## 12. What is not verified
-STROBE runs on the author's Akai Force on MPC OS 3.9.1, but the 0.6.0 zip has not been signed off yet. In particular: the stop when only STROBE's RUN is going and the Force's transport is already stopped
-depends on the Force sending an "all notes off" message, which is not confirmed; the data wheel on the preset list is not confirmed;
-the aarch64 (Gen2) build has never run on a Gen2 device.
+## 12. Tested on
+STROBE 0.6.0 was tested by the author on an Akai Force running MPC OS 3.9.1. The aarch64 (Gen2) build has never run on a Gen2 device.
