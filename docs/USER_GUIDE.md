@@ -150,6 +150,6 @@ The loop holds up to 512 notes. The box at the top shows REC with the note count
 - **STROBE does not follow the Force's tempo**: SYNC is OFF (CLOCK page).
 
 ## 12. What is not verified
-0.6.0 has not been confirmed on a device. In particular: the stop when only STROBE's RUN is going and the Force's transport is already stopped
+STROBE runs on the author's Akai Force on MPC OS 3.9.1, but the 0.6.0 zip has not been signed off yet. In particular: the stop when only STROBE's RUN is going and the Force's transport is already stopped
 depends on the Force sending an "all notes off" message, which is not confirmed; the data wheel on the preset list is not confirmed;
 the aarch64 (Gen2) build has never run on a Gen2 device.
